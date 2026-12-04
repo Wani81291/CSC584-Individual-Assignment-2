@@ -19,7 +19,7 @@ A Java Web Application built using HTML, Servlet, JavaBean, JDBC and Java DB tha
 
 ## 1. Student Profile Registration Page (Empty Form)
 Displays the main landing page of the **CSC584 Profile System**, featuring a clean registration form where users can input their Student ID, Full Name, Programme, Email, Hobbies, and Self Introduction.
-![1. Registration Page](SCREENSHOTS OF THE SYSTEM/Screenshot%202026-12-04%20164340.png)
+![1. Registration Page](SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20164340.png)
 
 ## 2. Filling Out the Registration Form
 Demonstrates entering sample student details (`2025178355` – Nur Syazwani) into the input fields before submitting the record.
