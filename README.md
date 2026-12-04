@@ -23,32 +23,32 @@ Displays the main landing page of the **CSC584 Profile System**, featuring a cle
 
 ## 2. Filling Out the Registration Form
 Demonstrates entering sample student details (`2025178355` – Nur Syazwani) into the input fields before submitting the record.
-![2. Filling Registration Form](screenshots/Screenshot%202026-12-04%20165100.png)
+![2. Filling Registration Form](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20165100.png)
 
 ## 3. Profile Submission Confirmation Page
 Displays a confirmation message (*"All set! Profile has been updated and saved."*) along with a summary table of the newly registered student's details and quick navigation buttons to view all records or add another profile.
-![3. Confirmation Page](screenshots/Screenshot%202026-12-04%20165315.png)
+![3. Confirmation Page](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20165315.png)
 
 ## 4. Registering a Second Student Profile
 Shows the registration form being filled out for a second student (`2023742158` – Adam Zhaqwan) to populate the database with multiple records.
-![4. Second Profile Form](screenshots/Screenshot%202026-12-04%20165630.png)
+![4. Second Profile Form](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20165630.png)
 
 ## 5. View All Registered Student Profiles
 Displays the complete list of registered students in a structured table view, complete with a search bar and individual **Delete** action buttons for each record.
-![5. View All Profiles](screenshots/Screenshot%202026-12-04%20165734.png)
+![5. View All Profiles](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20165734.png)
 
 ## 6. Search Functionality (Valid Match)
 Demonstrates filtering the records by searching for a specific Student ID (`2025178355`), dynamically narrowing down the table to show only the matching student profile.
-![6. Search Valid Match](screenshots/Screenshot%202026-12-04%20165828.png)
+![6. Search Valid Match](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20165828.png)
 
 ## 7. Search Functionality (No Records Found)
 Shows the system's empty-state handling (*"No student profiles found."*) when searching for a non-existent Student ID (`2025123885`).
-![7. Search No Match](screenshots/Screenshot%202026-12-04%20165923.png)
+![7. Search No Match](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20165923.png)
 
 ## 8. Delete Confirmation Prompt
 Displays a browser confirmation dialog (*"Delete this profile?"*) triggered upon clicking the **Delete** button to prevent accidental record removal.
-![8. Delete Confirmation](screenshots/Screenshot%202026-12-04%20170024.png)
+![8. Delete Confirmation](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20170024.png)
 
 ## 9. Updated Records After Deletion
 Shows the refreshed profile list confirming that the selected student record (`2023742158`) has been permanently removed from the system.
-![9. Updated Records](screenshots/Screenshot%202026-12-04%20170057.png)
+![9. Updated Records](ProfileManagementSystem/SCREENSHOTS%20OF%20THE%20SYSTEM/Screenshot%202026-12-04%20170057.png)
